@@ -1,0 +1,120 @@
+{
+  "steps": {
+    "personalInfo": "Personal Information",
+    "familyFinancial": "Family & Financial",
+    "situationDescription": "Situation Description"
+  },
+  "wizard": {
+    "step": "Step {{current}} of {{total}}",
+    "progress": "Form progress"
+  },
+  "personalInfo": {
+    "title": "Personal Information",
+    "subtitle": "Please provide your basic personal details.",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "nationalId": "National ID",
+    "nationalIdPlaceholder": "Enter your national ID number",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "genderPlaceholder": "Select gender",
+    "genderOptions": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "address": "Address",
+    "addressPlaceholder": "Enter your street address",
+    "city": "City",
+    "cityPlaceholder": "Enter your city",
+    "state": "State / Province",
+    "statePlaceholder": "Enter your state or province",
+    "country": "Country",
+    "countryPlaceholder": "Select your country",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email address"
+  },
+  "familyFinancial": {
+    "title": "Family & Financial Information",
+    "subtitle": "Tell us about your family and financial situation.",
+    "maritalStatus": "Marital Status",
+    "maritalStatusPlaceholder": "Select marital status",
+    "maritalStatusOptions": {
+      "single": "Single",
+      "married": "Married",
+      "divorced": "Divorced",
+      "widowed": "Widowed"
+    },
+    "numberOfDependents": "Number of Dependents",
+    "numberOfDependentsPlaceholder": "Enter number of dependents",
+    "employmentStatus": "Employment Status",
+    "employmentStatusPlaceholder": "Select employment status",
+    "employmentStatusOptions": {
+      "employed": "Employed",
+      "unemployed": "Unemployed",
+      "self-employed": "Self-employed",
+      "retired": "Retired",
+      "student": "Student"
+    },
+    "currency": "Currency",
+    "currencyPlaceholder": "Select",
+    "currencyOptions": {
+      "USD": "USD - US Dollar",
+      "EUR": "EUR - Euro",
+      "GBP": "GBP - British Pound",
+      "SAR": "SAR - Saudi Riyal",
+      "AED": "AED - UAE Dirham",
+      "EGP": "EGP - Egyptian Pound",
+      "INR": "INR - Indian Rupee"
+    },
+    "monthlyIncome": "Monthly Income",
+    "monthlyIncomePlaceholder": "Enter amount",
+    "housingStatus": "Housing Status",
+    "housingStatusPlaceholder": "Select housing status",
+    "housingStatusOptions": {
+      "own": "Own Home",
+      "rent": "Renting",
+      "with-family": "Living with Family",
+      "homeless": "Homeless"
+    }
+  },
+  "situationDescription": {
+    "title": "Describe Your Situation",
+    "subtitle": "Please describe your circumstances in detail. You can use AI assistance to help you write.",
+    "currentFinancialSituation": "Current Financial Situation",
+    "currentFinancialSituationPlaceholder": "Describe your current financial situation in detail (minimum 50 characters)...",
+    "employmentCircumstances": "Employment Circumstances",
+    "employmentCircumstancesPlaceholder": "Describe your employment circumstances in detail (minimum 50 characters)...",
+    "reasonForApplying": "Reason for Applying",
+    "reasonForApplyingPlaceholder": "Explain why you are applying for assistance (minimum 50 characters)..."
+  },
+  "validation": {
+    "fullNameRequired": "Full name is required",
+    "fullNameMin": "Full name must be at least 2 characters",
+    "nationalIdRequired": "National ID is required",
+    "nationalIdFormat": "Please enter a valid national ID",
+    "dateOfBirthRequired": "Date of birth is required",
+    "dateOfBirthAge": "You must be at least 18 years old",
+    "genderRequired": "Please select a gender",
+    "addressRequired": "Address is required",
+    "cityRequired": "City is required",
+    "stateRequired": "State is required",
+    "countryRequired": "Country is required",
+    "phoneRequired": "Phone number is required",
+    "phoneFormat": "Please enter a valid phone number",
+    "emailRequired": "Email is required",
+    "emailFormat": "Please enter a valid email address",
+    "maritalStatusRequired": "Please select marital status",
+    "numberOfDependentsRequired": "Number of dependents is required",
+    "numberOfDependentsMin": "Number of dependents cannot be negative",
+    "employmentStatusRequired": "Please select employment status",
+    "currencyRequired": "Please select a currency",
+    "monthlyIncomeRequired": "Monthly income is required",
+    "monthlyIncomeMin": "Monthly income cannot be negative",
+    "housingStatusRequired": "Please select housing status",
+    "descriptionRequired": "This field is required",
+    "descriptionMin": "Please write at least 50 characters"
+  }
+}

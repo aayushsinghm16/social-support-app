@@ -1,0 +1,89 @@
+{
+  "app": {
+    "title": "Social Support Portal",
+    "description": "Government social support portal for financial assistance applications"
+  },
+  "nav": {
+    "home": "Home",
+    "apply": "Apply Now",
+    "applications": "Applications",
+    "skipToContent": "Skip to main content"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggleTheme": "Toggle theme"
+  },
+  "language": {
+    "switchTo": "Switch language",
+    "en": "English",
+    "ar": "Arabic"
+  },
+  "actions": {
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit Application",
+    "save": "Save Progress",
+    "cancel": "Cancel",
+    "retry": "Try Again",
+    "close": "Close"
+  },
+  "status": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "submitting": "Submitting...",
+    "success": "Success!",
+    "error": "Something went wrong"
+  },
+  "errors": {
+    "generic": "An unexpected error occurred. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "formError": "There was an error with the form. Please try again.",
+    "required": "This field is required"
+  },
+  "persistence": {
+    "restoreTitle": "Continue Previous Application?",
+    "restoreMessage": "We found a saved application in progress. Would you like to continue where you left off?",
+    "restoreYes": "Continue",
+    "restoreNo": "Start Fresh"
+  },
+  "success": {
+    "title": "Application Submitted!",
+    "message": "Your social support application has been submitted successfully. You will receive a confirmation via email.",
+    "backHome": "Back to Home",
+    "viewApplications": "View Applications"
+  },
+  "applications": {
+    "title": "Submitted Applications",
+    "empty": "No applications submitted yet.",
+    "submittedAt": "Submitted",
+    "deleteConfirm": "Are you sure you want to delete this application?",
+    "delete": "Delete",
+    "personalInfo": "Personal Information",
+    "financialInfo": "Financial Information",
+    "situationInfo": "Situation Description",
+    "fields": {
+      "name": "Name",
+      "nationalId": "National ID",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "maritalStatus": "Marital Status",
+      "dependents": "Dependents",
+      "employment": "Employment",
+      "income": "Income",
+      "housing": "Housing",
+      "financialSituation": "Financial Situation",
+      "employmentCircumstances": "Employment Circumstances",
+      "reason": "Reason for Applying"
+    }
+  },
+  "footer": {
+    "copyright": "Social Support Portal. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

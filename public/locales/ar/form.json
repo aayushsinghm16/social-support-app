@@ -1,0 +1,120 @@
+{
+  "steps": {
+    "personalInfo": "المعلومات الشخصية",
+    "familyFinancial": "المعلومات العائلية والمالية",
+    "situationDescription": "وصف الحالة"
+  },
+  "wizard": {
+    "step": "الخطوة {{current}} من {{total}}",
+    "progress": "تقدم النموذج"
+  },
+  "personalInfo": {
+    "title": "المعلومات الشخصية",
+    "subtitle": "يرجى تقديم بياناتك الشخصية الأساسية.",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "أدخل اسمك الكامل",
+    "nationalId": "رقم الهوية الوطنية",
+    "nationalIdPlaceholder": "أدخل رقم الهوية الوطنية",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "genderPlaceholder": "اختر الجنس",
+    "genderOptions": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "other": "آخر"
+    },
+    "address": "العنوان",
+    "addressPlaceholder": "أدخل عنوانك",
+    "city": "المدينة",
+    "cityPlaceholder": "أدخل مدينتك",
+    "state": "المنطقة / المحافظة",
+    "statePlaceholder": "أدخل منطقتك أو محافظتك",
+    "country": "الدولة",
+    "countryPlaceholder": "اختر دولتك",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "أدخل رقم هاتفك",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني"
+  },
+  "familyFinancial": {
+    "title": "المعلومات العائلية والمالية",
+    "subtitle": "أخبرنا عن وضعك العائلي والمالي.",
+    "maritalStatus": "الحالة الاجتماعية",
+    "maritalStatusPlaceholder": "اختر الحالة الاجتماعية",
+    "maritalStatusOptions": {
+      "single": "أعزب",
+      "married": "متزوج",
+      "divorced": "مطلق",
+      "widowed": "أرمل"
+    },
+    "numberOfDependents": "عدد المعالين",
+    "numberOfDependentsPlaceholder": "أدخل عدد المعالين",
+    "employmentStatus": "الحالة الوظيفية",
+    "employmentStatusPlaceholder": "اختر الحالة الوظيفية",
+    "employmentStatusOptions": {
+      "employed": "موظف",
+      "unemployed": "عاطل عن العمل",
+      "self-employed": "عمل حر",
+      "retired": "متقاعد",
+      "student": "طالب"
+    },
+    "currency": "العملة",
+    "currencyPlaceholder": "اختر",
+    "currencyOptions": {
+      "USD": "USD - دولار أمريكي",
+      "EUR": "EUR - يورو",
+      "GBP": "GBP - جنيه إسترليني",
+      "SAR": "SAR - ريال سعودي",
+      "AED": "AED - درهم إماراتي",
+      "EGP": "EGP - جنيه مصري",
+      "INR": "INR - روبية هندية"
+    },
+    "monthlyIncome": "الدخل الشهري",
+    "monthlyIncomePlaceholder": "أدخل المبلغ",
+    "housingStatus": "حالة السكن",
+    "housingStatusPlaceholder": "اختر حالة السكن",
+    "housingStatusOptions": {
+      "own": "مالك",
+      "rent": "مستأجر",
+      "with-family": "مع العائلة",
+      "homeless": "بلا مأوى"
+    }
+  },
+  "situationDescription": {
+    "title": "وصف حالتك",
+    "subtitle": "يرجى وصف ظروفك بالتفصيل. يمكنك استخدام المساعد الذكي لمساعدتك في الكتابة.",
+    "currentFinancialSituation": "الوضع المالي الحالي",
+    "currentFinancialSituationPlaceholder": "صف وضعك المالي الحالي بالتفصيل (50 حرفاً على الأقل)...",
+    "employmentCircumstances": "الظروف الوظيفية",
+    "employmentCircumstancesPlaceholder": "صف ظروفك الوظيفية بالتفصيل (50 حرفاً على الأقل)...",
+    "reasonForApplying": "سبب التقديم",
+    "reasonForApplyingPlaceholder": "اشرح سبب تقديمك للمساعدة (50 حرفاً على الأقل)..."
+  },
+  "validation": {
+    "fullNameRequired": "الاسم الكامل مطلوب",
+    "fullNameMin": "يجب أن يكون الاسم حرفين على الأقل",
+    "nationalIdRequired": "رقم الهوية الوطنية مطلوب",
+    "nationalIdFormat": "يرجى إدخال رقم هوية صحيح",
+    "dateOfBirthRequired": "تاريخ الميلاد مطلوب",
+    "dateOfBirthAge": "يجب أن يكون عمرك 18 عاماً على الأقل",
+    "genderRequired": "يرجى اختيار الجنس",
+    "addressRequired": "العنوان مطلوب",
+    "cityRequired": "المدينة مطلوبة",
+    "stateRequired": "المنطقة مطلوبة",
+    "countryRequired": "الدولة مطلوبة",
+    "phoneRequired": "رقم الهاتف مطلوب",
+    "phoneFormat": "يرجى إدخال رقم هاتف صحيح",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailFormat": "يرجى إدخال بريد إلكتروني صحيح",
+    "maritalStatusRequired": "يرجى اختيار الحالة الاجتماعية",
+    "numberOfDependentsRequired": "عدد المعالين مطلوب",
+    "numberOfDependentsMin": "لا يمكن أن يكون عدد المعالين سالباً",
+    "employmentStatusRequired": "يرجى اختيار الحالة الوظيفية",
+    "currencyRequired": "يرجى اختيار العملة",
+    "monthlyIncomeRequired": "الدخل الشهري مطلوب",
+    "monthlyIncomeMin": "لا يمكن أن يكون الدخل الشهري سالباً",
+    "housingStatusRequired": "يرجى اختيار حالة السكن",
+    "descriptionRequired": "هذا الحقل مطلوب",
+    "descriptionMin": "يرجى كتابة 50 حرفاً على الأقل"
+  }
+}
