@@ -31,8 +31,8 @@ function buildUserPrompt(
   const employment = context.employmentStatus || 'not specified';
   const dependents = context.numberOfDependents ?? 'not specified';
   const currency = context.currency || '';
-  const rawIncome = context.monthlyIncome ?? 'not specified';
-  const income = rawIncome !== 'not specified' && currency ? `${rawIncome} ${currency}` : String(rawIncome);
+  const rawIncome = context.monthlyIncome;
+  const income = rawIncome && currency ? `${rawIncome} ${currency}` : rawIncome ? String(rawIncome) : 'not specified';
   const housing = context.housingStatus || 'not specified';
 
   switch (field) {
