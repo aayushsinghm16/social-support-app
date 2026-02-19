@@ -124,7 +124,7 @@ export function SituationDescriptionStep({
             htmlFor={field.name}
             error={
               errors[field.name]?.message
-                ? t(errors[field.name].message as string)
+                ? t(errors[field.name]?.message as string)
                 : undefined
             }
             required
